@@ -98,4 +98,4 @@ This project is open-source and free to use under the MIT License.
 
 ---
 
-### 👨‍💻 Developed by: [Maddineni Harsha Vardhan]
+### 👨‍💻 Developed by: [Pindi Venkata Avinash Reddy]
